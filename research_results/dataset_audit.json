@@ -1,0 +1,276 @@
+{
+  "environment": {
+    "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "pandas": "3.0.5",
+    "numpy": "2.5.1",
+    "sklearn": "1.9.0"
+  },
+  "datasets": {
+    "industrial_dataset.csv": {
+      "rows": 1800,
+      "columns": [
+        "timestamp",
+        "machine_id",
+        "vibration",
+        "acoustic",
+        "temperature",
+        "current",
+        "IMF_1",
+        "IMF_2",
+        "IMF_3",
+        "label"
+      ],
+      "sha256": "2b0e7218d1a87a8ec9d7100c048c98f0666d07263be7c9221ac7c5c3c02dd1a8",
+      "missing_values": {
+        "timestamp": 0,
+        "machine_id": 0,
+        "vibration": 0,
+        "acoustic": 0,
+        "temperature": 0,
+        "current": 0,
+        "IMF_1": 0,
+        "IMF_2": 0,
+        "IMF_3": 0,
+        "label": 0
+      },
+      "duplicate_full_rows": 0,
+      "missing_required_columns": [],
+      "label_counts": {
+        "0": 1598,
+        "1": 202
+      },
+      "machine_id_counts": {
+        "M01": 600,
+        "M02": 600,
+        "M03": 600
+      },
+      "timestamp": {
+        "invalid_or_missing": 0,
+        "min": "2024-07-01 08:00:00",
+        "max": "2024-07-01 17:59:00"
+      },
+      "invalid_or_missing_numeric": {
+        "temperature": 0,
+        "vibration": 0,
+        "acoustic": 0,
+        "current": 0
+      },
+      "duplicate_feature_rows": 0,
+      "feature_statistics": {
+        "temperature": {
+          "count": 1800.0,
+          "mean": 66.3557222222,
+          "std": 4.448128852,
+          "min": 58.36,
+          "25%": 63.73,
+          "50%": 65.355,
+          "75%": 66.99,
+          "max": 85.16
+        },
+        "vibration": {
+          "count": 1800.0,
+          "mean": 0.843295,
+          "std": 0.1366902837,
+          "min": 0.645,
+          "25%": 0.769,
+          "50%": 0.805,
+          "75%": 0.851,
+          "max": 1.405
+        },
+        "acoustic": {
+          "count": 1800.0,
+          "mean": 0.6338977778,
+          "std": 0.1079889984,
+          "min": 0.43,
+          "25%": 0.572,
+          "50%": 0.609,
+          "75%": 0.65125,
+          "max": 1.083
+        },
+        "current": {
+          "count": 1800.0,
+          "mean": 12.3286,
+          "std": 1.09451045,
+          "min": 10.29,
+          "25%": 11.7,
+          "50%": 12.08,
+          "75%": 12.48,
+          "max": 16.94
+        }
+      },
+      "identical_feature_groups_with_conflicting_labels": 0
+    },
+    "selected_dataset.csv": {
+      "rows": 1800,
+      "columns": [
+        "timestamp",
+        "machine_id",
+        "temperature",
+        "vibration",
+        "acoustic",
+        "current",
+        "label"
+      ],
+      "sha256": "6b188c237342723f6613212606d97c90a3a7346e6158dedfcde3eb5ba7c5f466",
+      "missing_values": {
+        "timestamp": 0,
+        "machine_id": 0,
+        "temperature": 0,
+        "vibration": 0,
+        "acoustic": 0,
+        "current": 0,
+        "label": 0
+      },
+      "duplicate_full_rows": 0,
+      "missing_required_columns": [],
+      "label_counts": {
+        "0": 1598,
+        "1": 202
+      },
+      "machine_id_counts": {
+        "M01": 600,
+        "M02": 600,
+        "M03": 600
+      },
+      "timestamp": {
+        "invalid_or_missing": 0,
+        "min": "2024-07-01 08:00:00",
+        "max": "2024-07-01 17:59:00"
+      },
+      "invalid_or_missing_numeric": {
+        "temperature": 0,
+        "vibration": 0,
+        "acoustic": 0,
+        "current": 0
+      },
+      "duplicate_feature_rows": 0,
+      "feature_statistics": {
+        "temperature": {
+          "count": 1800.0,
+          "mean": 66.3557222222,
+          "std": 4.448128852,
+          "min": 58.36,
+          "25%": 63.73,
+          "50%": 65.355,
+          "75%": 66.99,
+          "max": 85.16
+        },
+        "vibration": {
+          "count": 1800.0,
+          "mean": 0.843295,
+          "std": 0.1366902837,
+          "min": 0.645,
+          "25%": 0.769,
+          "50%": 0.805,
+          "75%": 0.851,
+          "max": 1.405
+        },
+        "acoustic": {
+          "count": 1800.0,
+          "mean": 0.6338977778,
+          "std": 0.1079889984,
+          "min": 0.43,
+          "25%": 0.572,
+          "50%": 0.609,
+          "75%": 0.65125,
+          "max": 1.083
+        },
+        "current": {
+          "count": 1800.0,
+          "mean": 12.3286,
+          "std": 1.09451045,
+          "min": 10.29,
+          "25%": 11.7,
+          "50%": 12.08,
+          "75%": 12.48,
+          "max": 16.94
+        }
+      },
+      "identical_feature_groups_with_conflicting_labels": 0
+    },
+    "live_sensor_data.csv": {
+      "rows": 210,
+      "columns": [
+        "timestamp",
+        "machine_id",
+        "temperature",
+        "vibration",
+        "acoustic",
+        "current"
+      ],
+      "sha256": "3a9aa4cb9f208ee39f7b98f77b2405bc930d827ac44bb7e0ea113026c5ef2ff0",
+      "missing_values": {
+        "timestamp": 0,
+        "machine_id": 0,
+        "temperature": 0,
+        "vibration": 0,
+        "acoustic": 0,
+        "current": 0
+      },
+      "duplicate_full_rows": 0,
+      "missing_required_columns": [
+        "label"
+      ],
+      "machine_id_counts": {
+        "M01": 70,
+        "M02": 70,
+        "M03": 70
+      },
+      "timestamp": {
+        "invalid_or_missing": 0,
+        "min": "2026-07-29 09:00:00",
+        "max": "2026-07-29 11:11:30"
+      },
+      "invalid_or_missing_numeric": {
+        "temperature": 0,
+        "vibration": 0,
+        "acoustic": 0,
+        "current": 0
+      },
+      "duplicate_feature_rows": 0,
+      "feature_statistics": {
+        "temperature": {
+          "count": 210.0,
+          "mean": 58.64,
+          "std": 22.1184078223,
+          "min": 34.02,
+          "25%": 41.515,
+          "50%": 47.16,
+          "75%": 71.4375,
+          "max": 104.87
+        },
+        "vibration": {
+          "count": 210.0,
+          "mean": 1.6298095238,
+          "std": 1.5734027252,
+          "min": 0.21,
+          "25%": 0.5325,
+          "50%": 0.83,
+          "75%": 2.0725,
+          "max": 5.47
+        },
+        "acoustic": {
+          "count": 210.0,
+          "mean": 44.4808095238,
+          "std": 23.0030026709,
+          "min": 18.01,
+          "25%": 27.0375,
+          "50%": 33.945,
+          "75%": 56.0525,
+          "max": 94.98
+        },
+        "current": {
+          "count": 210.0,
+          "mean": 7.1973333333,
+          "std": 3.0203616079,
+          "min": 4.01,
+          "25%": 4.94,
+          "50%": 5.86,
+          "75%": 7.9825,
+          "max": 13.99
+        }
+      }
+    }
+  }
+}
