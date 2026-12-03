@@ -1,0 +1,382 @@
+{
+  "index": 2,
+  "records": [
+    {
+      "incident_id": "E12-e12-pilot-01-4720",
+      "row_index": 4720,
+      "source": "AI4I_holdout_replay",
+      "observed_utc": "2026-12-03T15:42:55.559654+00:00",
+      "features": {
+        "Air temperature [K]": 303.4,
+        "Process temperature [K]": 311.7,
+        "Rotational speed [rpm]": 1353.0,
+        "Torque [Nm]": 44.1,
+        "Tool wear [min]": 192.0,
+        "Type": "M"
+      },
+      "fault_score": 0.7142588496208191,
+      "threshold": 0.3537057936191559,
+      "model": "XGB",
+      "model_sha256": "cca4a3e144ab5bd1aed87afd7dd73da42c0c383d6316271d7238982c5b8cae9f",
+      "status": "PREDICTED_FAULT"
+    },
+    {
+      "incident_id": "E12-e12-pilot-01-5996",
+      "row_index": 5996,
+      "source": "AI4I_holdout_replay",
+      "observed_utc": "2026-12-03T15:42:56.433312+00:00",
+      "features": {
+        "Air temperature [K]": 300.5,
+        "Process temperature [K]": 310.2,
+        "Rotational speed [rpm]": 1386.0,
+        "Torque [Nm]": 48.2,
+        "Tool wear [min]": 225.0,
+        "Type": "M"
+      },
+      "fault_score": 0.5280464887619019,
+      "threshold": 0.3537057936191559,
+      "model": "XGB",
+      "model_sha256": "cca4a3e144ab5bd1aed87afd7dd73da42c0c383d6316271d7238982c5b8cae9f",
+      "status": "PREDICTED_FAULT"
+    },
+    {
+      "incident_id": "E12-e12-pilot-01-4618",
+      "row_index": 4618,
+      "source": "AI4I_holdout_replay",
+      "observed_utc": "2026-12-03T15:42:57.365225+00:00",
+      "features": {
+        "Air temperature [K]": 303.0,
+        "Process temperature [K]": 311.3,
+        "Rotational speed [rpm]": 1335.0,
+        "Torque [Nm]": 53.6,
+        "Tool wear [min]": 164.0,
+        "Type": "M"
+      },
+      "fault_score": 0.8889626264572144,
+      "threshold": 0.3537057936191559,
+      "model": "XGB",
+      "model_sha256": "cca4a3e144ab5bd1aed87afd7dd73da42c0c383d6316271d7238982c5b8cae9f",
+      "status": "PREDICTED_FAULT"
+    },
+    {
+      "incident_id": "E12-e12-pilot-01-327",
+      "row_index": 327,
+      "source": "AI4I_holdout_replay",
+      "observed_utc": "2026-12-03T15:43:01.233779+00:00",
+      "features": {
+        "Air temperature [K]": 297.7,
+        "Process temperature [K]": 308.5,
+        "Rotational speed [rpm]": 1373.0,
+        "Torque [Nm]": 56.7,
+        "Tool wear [min]": 203.0,
+        "Type": "L"
+      },
+      "fault_score": 0.9219511151313782,
+      "threshold": 0.3537057936191559,
+      "model": "XGB",
+      "model_sha256": "cca4a3e144ab5bd1aed87afd7dd73da42c0c383d6316271d7238982c5b8cae9f",
+      "status": "PREDICTED_FAULT"
+    },
+    {
+      "incident_id": "E12-e12-pilot-01-4081",
+      "row_index": 4081,
+      "source": "AI4I_holdout_replay",
+      "observed_utc": "2026-12-03T15:43:04.346748+00:00",
+      "features": {
+        "Air temperature [K]": 302.0,
+        "Process temperature [K]": 310.4,
+        "Rotational speed [rpm]": 1336.0,
+        "Torque [Nm]": 58.2,
+        "Tool wear [min]": 110.0,
+        "Type": "L"
+      },
+      "fault_score": 0.7438808083534241,
+      "threshold": 0.3537057936191559,
+      "model": "XGB",
+      "model_sha256": "cca4a3e144ab5bd1aed87afd7dd73da42c0c383d6316271d7238982c5b8cae9f",
+      "status": "PREDICTED_FAULT"
+    },
+    {
+      "incident_id": "E12-e12-pilot-01-4130",
+      "row_index": 4130,
+      "source": "AI4I_holdout_replay",
+      "observed_utc": "2026-12-03T15:43:06.529144+00:00",
+      "features": {
+        "Air temperature [K]": 301.9,
+        "Process temperature [K]": 310.4,
+        "Rotational speed [rpm]": 1286.0,
+        "Torque [Nm]": 62.8,
+        "Tool wear [min]": 22.0,
+        "Type": "L"
+      },
+      "fault_score": 0.47791022062301636,
+      "threshold": 0.3537057936191559,
+      "model": "XGB",
+      "model_sha256": "cca4a3e144ab5bd1aed87afd7dd73da42c0c383d6316271d7238982c5b8cae9f",
+      "status": "PREDICTED_FAULT"
+    },
+    {
+      "incident_id": "E12-e12-pilot-01-4179",
+      "row_index": 4179,
+      "source": "AI4I_holdout_replay",
+      "observed_utc": "2026-12-03T15:43:07.516511+00:00",
+      "features": {
+        "Air temperature [K]": 302.4,
+        "Process temperature [K]": 310.9,
+        "Rotational speed [rpm]": 1349.0,
+        "Torque [Nm]": 46.1,
+        "Tool wear [min]": 148.0,
+        "Type": "L"
+      },
+      "fault_score": 0.8451840281486511,
+      "threshold": 0.3537057936191559,
+      "model": "XGB",
+      "model_sha256": "cca4a3e144ab5bd1aed87afd7dd73da42c0c383d6316271d7238982c5b8cae9f",
+      "status": "PREDICTED_FAULT"
+    },
+    {
+      "incident_id": "E12-e12-pilot-01-4080",
+      "row_index": 4080,
+      "source": "AI4I_holdout_replay",
+      "observed_utc": "2026-12-03T15:43:07.768757+00:00",
+      "features": {
+        "Air temperature [K]": 302.0,
+        "Process temperature [K]": 310.4,
+        "Rotational speed [rpm]": 1357.0,
+        "Torque [Nm]": 58.0,
+        "Tool wear [min]": 108.0,
+        "Type": "L"
+      },
+      "fault_score": 0.7526559233665466,
+      "threshold": 0.3537057936191559,
+      "model": "XGB",
+      "model_sha256": "cca4a3e144ab5bd1aed87afd7dd73da42c0c383d6316271d7238982c5b8cae9f",
+      "status": "PREDICTED_FAULT"
+    },
+    {
+      "incident_id": "E12-e12-pilot-01-8245",
+      "row_index": 8245,
+      "source": "AI4I_holdout_replay",
+      "observed_utc": "2026-12-03T15:43:08.376023+00:00",
+      "features": {
+        "Air temperature [K]": 299.0,
+        "Process temperature [K]": 310.3,
+        "Rotational speed [rpm]": 1303.0,
+        "Torque [Nm]": 68.6,
+        "Tool wear [min]": 111.0,
+        "Type": "M"
+      },
+      "fault_score": 0.9383378624916077,
+      "threshold": 0.3537057936191559,
+      "model": "XGB",
+      "model_sha256": "cca4a3e144ab5bd1aed87afd7dd73da42c0c383d6316271d7238982c5b8cae9f",
+      "status": "PREDICTED_FAULT"
+    },
+    {
+      "incident_id": "E12-e12-pilot-01-4120",
+      "row_index": 4120,
+      "source": "AI4I_holdout_replay",
+      "observed_utc": "2026-12-03T15:43:09.484624+00:00",
+      "features": {
+        "Air temperature [K]": 302.1,
+        "Process temperature [K]": 310.7,
+        "Rotational speed [rpm]": 1376.0,
+        "Torque [Nm]": 46.3,
+        "Tool wear [min]": 210.0,
+        "Type": "M"
+      },
+      "fault_score": 0.6317272782325745,
+      "threshold": 0.3537057936191559,
+      "model": "XGB",
+      "model_sha256": "cca4a3e144ab5bd1aed87afd7dd73da42c0c383d6316271d7238982c5b8cae9f",
+      "status": "PREDICTED_FAULT"
+    },
+    {
+      "incident_id": "E12-e12-pilot-01-6078",
+      "row_index": 6078,
+      "source": "AI4I_holdout_replay",
+      "observed_utc": "2026-12-03T15:43:12.415234+00:00",
+      "features": {
+        "Air temperature [K]": 300.8,
+        "Process temperature [K]": 310.7,
+        "Rotational speed [rpm]": 1339.0,
+        "Torque [Nm]": 59.1,
+        "Tool wear [min]": 203.0,
+        "Type": "L"
+      },
+      "fault_score": 0.895774245262146,
+      "threshold": 0.3537057936191559,
+      "model": "XGB",
+      "model_sha256": "cca4a3e144ab5bd1aed87afd7dd73da42c0c383d6316271d7238982c5b8cae9f",
+      "status": "PREDICTED_FAULT"
+    },
+    {
+      "incident_id": "E12-e12-pilot-01-249",
+      "row_index": 249,
+      "source": "AI4I_holdout_replay",
+      "observed_utc": "2026-12-03T15:43:13.383792+00:00",
+      "features": {
+        "Air temperature [K]": 298.0,
+        "Process temperature [K]": 308.3,
+        "Rotational speed [rpm]": 1405.0,
+        "Torque [Nm]": 56.2,
+        "Tool wear [min]": 218.0,
+        "Type": "L"
+      },
+      "fault_score": 0.9260544776916504,
+      "threshold": 0.3537057936191559,
+      "model": "XGB",
+      "model_sha256": "cca4a3e144ab5bd1aed87afd7dd73da42c0c383d6316271d7238982c5b8cae9f",
+      "status": "PREDICTED_FAULT"
+    },
+    {
+      "incident_id": "E12-e12-pilot-01-5270",
+      "row_index": 5270,
+      "source": "AI4I_holdout_replay",
+      "observed_utc": "2026-12-03T15:43:15.177622+00:00",
+      "features": {
+        "Air temperature [K]": 303.5,
+        "Process temperature [K]": 312.9,
+        "Rotational speed [rpm]": 1275.0,
+        "Torque [Nm]": 64.4,
+        "Tool wear [min]": 113.0,
+        "Type": "L"
+      },
+      "fault_score": 0.5199377536773682,
+      "threshold": 0.3537057936191559,
+      "model": "XGB",
+      "model_sha256": "cca4a3e144ab5bd1aed87afd7dd73da42c0c383d6316271d7238982c5b8cae9f",
+      "status": "PREDICTED_FAULT"
+    },
+    {
+      "incident_id": "E12-e12-pilot-01-8607",
+      "row_index": 8607,
+      "source": "AI4I_holdout_replay",
+      "observed_utc": "2026-12-03T15:43:18.391950+00:00",
+      "features": {
+        "Air temperature [K]": 297.5,
+        "Process temperature [K]": 308.4,
+        "Rotational speed [rpm]": 1433.0,
+        "Torque [Nm]": 50.0,
+        "Tool wear [min]": 218.0,
+        "Type": "L"
+      },
+      "fault_score": 0.43165966868400574,
+      "threshold": 0.3537057936191559,
+      "model": "XGB",
+      "model_sha256": "cca4a3e144ab5bd1aed87afd7dd73da42c0c383d6316271d7238982c5b8cae9f",
+      "status": "PREDICTED_FAULT"
+    },
+    {
+      "incident_id": "E12-e12-pilot-01-3935",
+      "row_index": 3935,
+      "source": "AI4I_holdout_replay",
+      "observed_utc": "2026-12-03T15:43:21.025388+00:00",
+      "features": {
+        "Air temperature [K]": 302.6,
+        "Process temperature [K]": 311.6,
+        "Rotational speed [rpm]": 1227.0,
+        "Torque [Nm]": 68.2,
+        "Tool wear [min]": 187.0,
+        "Type": "M"
+      },
+      "fault_score": 0.9005101919174194,
+      "threshold": 0.3537057936191559,
+      "model": "XGB",
+      "model_sha256": "cca4a3e144ab5bd1aed87afd7dd73da42c0c383d6316271d7238982c5b8cae9f",
+      "status": "PREDICTED_FAULT"
+    },
+    {
+      "incident_id": "E12-e12-pilot-01-6612",
+      "row_index": 6612,
+      "source": "AI4I_holdout_replay",
+      "observed_utc": "2026-12-03T15:43:27.529144+00:00",
+      "features": {
+        "Air temperature [K]": 301.6,
+        "Process temperature [K]": 310.6,
+        "Rotational speed [rpm]": 1222.0,
+        "Torque [Nm]": 70.0,
+        "Tool wear [min]": 62.0,
+        "Type": "L"
+      },
+      "fault_score": 0.389946311712265,
+      "threshold": 0.3537057936191559,
+      "model": "XGB",
+      "model_sha256": "cca4a3e144ab5bd1aed87afd7dd73da42c0c383d6316271d7238982c5b8cae9f",
+      "status": "PREDICTED_FAULT"
+    },
+    {
+      "incident_id": "E12-e12-pilot-01-4661",
+      "row_index": 4661,
+      "source": "AI4I_holdout_replay",
+      "observed_utc": "2026-12-03T15:43:27.871453+00:00",
+      "features": {
+        "Air temperature [K]": 303.3,
+        "Process temperature [K]": 311.3,
+        "Rotational speed [rpm]": 1350.0,
+        "Torque [Nm]": 48.1,
+        "Tool wear [min]": 32.0,
+        "Type": "L"
+      },
+      "fault_score": 0.9104547500610352,
+      "threshold": 0.3537057936191559,
+      "model": "XGB",
+      "model_sha256": "cca4a3e144ab5bd1aed87afd7dd73da42c0c383d6316271d7238982c5b8cae9f",
+      "status": "PREDICTED_FAULT"
+    },
+    {
+      "incident_id": "E12-e12-pilot-01-4342",
+      "row_index": 4342,
+      "source": "AI4I_holdout_replay",
+      "observed_utc": "2026-12-03T15:43:32.435975+00:00",
+      "features": {
+        "Air temperature [K]": 301.7,
+        "Process temperature [K]": 309.8,
+        "Rotational speed [rpm]": 1284.0,
+        "Torque [Nm]": 68.2,
+        "Tool wear [min]": 111.0,
+        "Type": "M"
+      },
+      "fault_score": 0.7203085422515869,
+      "threshold": 0.3537057936191559,
+      "model": "XGB",
+      "model_sha256": "cca4a3e144ab5bd1aed87afd7dd73da42c0c383d6316271d7238982c5b8cae9f",
+      "status": "PREDICTED_FAULT"
+    },
+    {
+      "incident_id": "E12-e12-pilot-01-4727",
+      "row_index": 4727,
+      "source": "AI4I_holdout_replay",
+      "observed_utc": "2026-12-03T15:43:33.132722+00:00",
+      "features": {
+        "Air temperature [K]": 303.4,
+        "Process temperature [K]": 311.8,
+        "Rotational speed [rpm]": 1341.0,
+        "Torque [Nm]": 47.0,
+        "Tool wear [min]": 210.0,
+        "Type": "M"
+      },
+      "fault_score": 0.7221782803535461,
+      "threshold": 0.3537057936191559,
+      "model": "XGB",
+      "model_sha256": "cca4a3e144ab5bd1aed87afd7dd73da42c0c383d6316271d7238982c5b8cae9f",
+      "status": "PREDICTED_FAULT"
+    }
+  ],
+  "commitment": "8cfbb407af3afa0456c76c6e78ba12a2afcd35e5b51b468cd57e19a84196d3b8",
+  "status": "verified",
+  "transaction": {
+    "batch_index": 2,
+    "records": 19,
+    "commitment": "8cfbb407af3afa0456c76c6e78ba12a2afcd35e5b51b468cd57e19a84196d3b8",
+    "tx_hash": "1f9bb42f6571a26012b341e8b5abd7ebfed913778f37307f2f15e42ad1c7d43b",
+    "block": 1206,
+    "gas": 73322,
+    "commitment_ms": 6.118229001003783,
+    "submission_ms": 311.7406140008825,
+    "receipt_wait_ms": 54.74562499875901,
+    "receipt_ms": 366.4862389996415,
+    "readback_ms": 108.10657500405796,
+    "readback_ok": true
+  }
+}
