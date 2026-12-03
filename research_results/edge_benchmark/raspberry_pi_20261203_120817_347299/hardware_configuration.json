@@ -1,0 +1,31 @@
+{
+  "device": "Raspberry Pi 3 Model B Rev 1.2",
+  "platform": "Linux-6.12.75+rpt-rpi-v7-armv7l-with-glibc2.41",
+  "processor": "",
+  "python": "3.13.5",
+  "cpu_logical": 4,
+  "ram_bytes": 965750784,
+  "versions": {
+    "scikit-learn": "1.4.2",
+    "numpy": "2.2.4",
+    "pandas": "2.2.3+dfsg",
+    "joblib": "1.4.2",
+    "psutil": "5.9.8",
+    "xgboost": "3.0.0",
+    "threadpoolctl": "3.1.0"
+  },
+  "source_sklearn": "1.9.0",
+  "dataset_sha256": "dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e",
+  "source_parameters_sha256": "d54a12ef4fe128cdab21d1ad73cd389b89cc2b212f48da32a56bb11dd1d05184",
+  "mode": "refit",
+  "thread_limit": 1,
+  "models": [
+    "LR",
+    "RF",
+    "HGB",
+    "XGB"
+  ],
+  "single_repeats": 300,
+  "batch_repeats": 30,
+  "measurement": "prebuilt DataFrame -> preprocessing -> predict_proba -> F1 threshold; excludes acquisition, hashing and blockchain; RSS sampled every 20 ms; CPU percent relative to one core"
+}
