@@ -1,0 +1,13 @@
+scheme,test,observed,expected,passed
+legacy_hex,valid_proof,True,True,True
+legacy_hex,modified_payload_rejected,True,True,True
+legacy_hex,wrong_index_rejected,True,True,True
+legacy_hex,reordered_records_rejected,True,True,True
+legacy_hex,deleted_record_rejected,True,True,True
+legacy_hex,duplicate_last_changes_commitment,False,False,True
+binary_count_bound,valid_proof,True,True,True
+binary_count_bound,modified_payload_rejected,True,True,True
+binary_count_bound,wrong_index_rejected,True,True,True
+binary_count_bound,reordered_records_rejected,True,True,True
+binary_count_bound,deleted_record_rejected,True,True,True
+binary_count_bound,duplicate_last_changes_commitment,True,True,True

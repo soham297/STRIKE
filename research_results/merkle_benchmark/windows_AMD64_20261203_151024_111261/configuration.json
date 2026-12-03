@@ -1,0 +1,32 @@
+{
+  "device": "AMD64",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "python": "3.12.4",
+  "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+  "cpu_logical": 16,
+  "canonical_records_sha256": "a220a2548e8c5da028ef9718df359c147fabc6313253b99b8edfb5587603d726",
+  "source_records": 54,
+  "sizes": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024,
+    2048,
+    4096
+  ],
+  "rounds": 30,
+  "temperature_before_c": null,
+  "temperature_after_c": null,
+  "workload": "deterministic repeated incident templates with unique synthetic IDs; original 54 records for legacy roots",
+  "measurement": "single operation timings including Python calls; allocation peak measured separately using tracemalloc, not RSS; proof payload excludes index/count/framing; no I/O or blockchain",
+  "legacy": "SHA256 UTF-8 sorted JSON, ASCII hex parent concatenation, duplicate odd last",
+  "alternative": "SHA256(00||payload), SHA256(01||left||right), SHA256(02||uint64be(count)||root); duplicate odd last; experimental not claimed novel"
+}
