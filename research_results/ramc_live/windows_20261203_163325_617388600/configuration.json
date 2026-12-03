@@ -1,0 +1,52 @@
+{
+  "records": 10,
+  "seeds": 1,
+  "rates": [
+    5.0
+  ],
+  "patterns": [
+    "poisson"
+  ],
+  "reserve_s": 0.1213947,
+  "policies": [
+    [
+      "individual",
+      1,
+      0
+    ],
+    [
+      "fixed",
+      20,
+      0
+    ],
+    [
+      "periodic",
+      10,
+      0.25
+    ],
+    [
+      "hybrid",
+      20,
+      0.25
+    ],
+    [
+      "ramc",
+      20,
+      0
+    ],
+    [
+      "ramc",
+      54,
+      0
+    ]
+  ],
+  "policy_notes": "E10-A uses exact simulated server availability; E10-B estimates remaining queued service conservatively as reserve times outstanding jobs. This live scheduling variant must be distinguished from exact simulation.",
+  "client": "Ganache/v7.9.2/EthereumJS TestRPC/v7.9.2/ethereum-js",
+  "chain_id": 1337,
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.4",
+  "artifact_sha256": "0dac85bd029a09a55d4f41f32fa649ff915e19506f5d20ecd306b2e0c4e77bfa",
+  "source_fingerprint": "a220a2548e8c5da028ef9718df359c147fabc6313253b99b8edfb5587603d726",
+  "measurement": "real-time synthetic arrivals; actual observed arrival and receipt monotonic timestamps; producer independent of FIFO worker; readback blocks worker; deployment excluded; RAMC reserve includes estimated outstanding job count; no retry or network faults",
+  "scope": "local Ganache only; synthetic priorities/deadlines; no sensor acquisition or inference; receipt is not finality; periodic timer from first pending arrival"
+}
