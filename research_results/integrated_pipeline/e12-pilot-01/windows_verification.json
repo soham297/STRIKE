@@ -1,0 +1,9 @@
+{
+  "verified": true,
+  "run_id": "e12-pilot-01",
+  "batches": 3,
+  "incidents": 59,
+  "gas": 237066,
+  "method": "recomputed commitments and matched receipts/events/readback; coverage against recorded predictions, not independent classifier validation",
+  "utc": "2026-12-03T15:46:48.295082+00:00"
+}
