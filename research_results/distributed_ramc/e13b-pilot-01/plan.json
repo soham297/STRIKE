@@ -1,0 +1,123 @@
+{
+  "profile": "pilot",
+  "cases": [
+    {
+      "case_id": "case_000",
+      "policy": "hybrid",
+      "rate": 1,
+      "pattern": "poisson",
+      "seed": 4300,
+      "records": 24,
+      "workload_sha256": "bcee3d8c06b03f1baaa426c718a5d249253cf4a72f32c9074f2b60ea1d92c584"
+    },
+    {
+      "case_id": "case_001",
+      "policy": "deadline_only",
+      "rate": 1,
+      "pattern": "poisson",
+      "seed": 4300,
+      "records": 24,
+      "workload_sha256": "bcee3d8c06b03f1baaa426c718a5d249253cf4a72f32c9074f2b60ea1d92c584"
+    },
+    {
+      "case_id": "case_002",
+      "policy": "fixed",
+      "rate": 1,
+      "pattern": "poisson",
+      "seed": 4300,
+      "records": 24,
+      "workload_sha256": "bcee3d8c06b03f1baaa426c718a5d249253cf4a72f32c9074f2b60ea1d92c584"
+    },
+    {
+      "case_id": "case_003",
+      "policy": "individual",
+      "rate": 1,
+      "pattern": "poisson",
+      "seed": 4300,
+      "records": 24,
+      "workload_sha256": "bcee3d8c06b03f1baaa426c718a5d249253cf4a72f32c9074f2b60ea1d92c584"
+    },
+    {
+      "case_id": "case_004",
+      "policy": "periodic",
+      "rate": 1,
+      "pattern": "poisson",
+      "seed": 4300,
+      "records": 24,
+      "workload_sha256": "bcee3d8c06b03f1baaa426c718a5d249253cf4a72f32c9074f2b60ea1d92c584"
+    },
+    {
+      "case_id": "case_005",
+      "policy": "ramc",
+      "rate": 1,
+      "pattern": "poisson",
+      "seed": 4300,
+      "records": 24,
+      "workload_sha256": "bcee3d8c06b03f1baaa426c718a5d249253cf4a72f32c9074f2b60ea1d92c584"
+    },
+    {
+      "case_id": "case_006",
+      "policy": "individual",
+      "rate": 5,
+      "pattern": "poisson",
+      "seed": 4300,
+      "records": 24,
+      "workload_sha256": "f72ce304023b109ea09d3a06701d4275697b509958467c4c6dcb3de40fc3288e"
+    },
+    {
+      "case_id": "case_007",
+      "policy": "periodic",
+      "rate": 5,
+      "pattern": "poisson",
+      "seed": 4300,
+      "records": 24,
+      "workload_sha256": "f72ce304023b109ea09d3a06701d4275697b509958467c4c6dcb3de40fc3288e"
+    },
+    {
+      "case_id": "case_008",
+      "policy": "deadline_only",
+      "rate": 5,
+      "pattern": "poisson",
+      "seed": 4300,
+      "records": 24,
+      "workload_sha256": "f72ce304023b109ea09d3a06701d4275697b509958467c4c6dcb3de40fc3288e"
+    },
+    {
+      "case_id": "case_009",
+      "policy": "ramc",
+      "rate": 5,
+      "pattern": "poisson",
+      "seed": 4300,
+      "records": 24,
+      "workload_sha256": "f72ce304023b109ea09d3a06701d4275697b509958467c4c6dcb3de40fc3288e"
+    },
+    {
+      "case_id": "case_010",
+      "policy": "fixed",
+      "rate": 5,
+      "pattern": "poisson",
+      "seed": 4300,
+      "records": 24,
+      "workload_sha256": "f72ce304023b109ea09d3a06701d4275697b509958467c4c6dcb3de40fc3288e"
+    },
+    {
+      "case_id": "case_011",
+      "policy": "hybrid",
+      "rate": 5,
+      "pattern": "poisson",
+      "seed": 4300,
+      "records": 24,
+      "workload_sha256": "f72ce304023b109ea09d3a06701d4275697b509958467c4c6dcb3de40fc3288e"
+    }
+  ],
+  "reserve_s": 0.522773294450235,
+  "calibration_sha256": "bf3b24405e629f32c35a183e828ab84ee861b3239542a152147a3a0d05b3bde4",
+  "capacity": 20,
+  "period_s": 1.0,
+  "priority_budgets_s": {
+    "high": 1.5,
+    "medium": 4,
+    "low": 10
+  },
+  "note": "Synthetic priority weights and budgets; fixed before evaluation. Periodic timer from first pending arrival; final partial flush for all policies. Bursty generator uses eight fast and two slow gaps, nominal rate parameter, not exact realized rate."
+}
