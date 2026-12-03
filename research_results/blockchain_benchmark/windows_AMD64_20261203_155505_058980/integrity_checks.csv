@@ -1,0 +1,6 @@
+repeat,scheme,batch_size,expected_entries,actual_entries,all_readbacks_ok
+1,legacy,1,5,5,True
+1,compact,5,1,1,True
+1,compact,1,5,5,True
+1,legacy,5,1,1,True
+1,raw,1,5,5,True

@@ -1,0 +1,29 @@
+{
+  "client": "Ganache/v7.9.2/EthereumJS TestRPC/v7.9.2/ethereum-js",
+  "chain_id": 1337,
+  "network_id": "1796293390196",
+  "block_gas_limit": 30000000,
+  "python": "3.12.4",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "source_fingerprint": "a220a2548e8c5da028ef9718df359c147fabc6313253b99b8edfb5587603d726",
+  "workload_fingerprint": "3dce934f613d9ef1008802df12dc9a0386fab7358f4dfb60182d6f6b3f00ed2d",
+  "records": 54,
+  "repeats": 3,
+  "sizes": [
+    1,
+    5,
+    10,
+    20,
+    32,
+    54
+  ],
+  "artifact_sha256": {
+    "legacy": "8496d08f7978a24765ec2d8e0b0c81d0c71d21ae1e37c6f9d522a39650a982c7",
+    "compact": "0dac85bd029a09a55d4f41f32fa649ff915e19506f5d20ecd306b2e0c4e77bfa"
+  },
+  "measurement": "serial submit to receipt; includes RPC and web3 transaction preparation/estimation; one receipt, not finality; deployment and commitment generation separately measured; no batching wait; fresh contract per case/repetition",
+  "workload": "synthetic unique IDs from existing incident templates; legacy metadata fixed placeholders, not actual severity",
+  "rpc": "loopback Ganache",
+  "start_block": 22
+}
