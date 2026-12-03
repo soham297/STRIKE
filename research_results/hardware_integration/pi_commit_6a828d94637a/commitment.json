@@ -1,0 +1,14 @@
+{
+    "record_count": 5,
+    "leaf_hashes": [
+        "cb70a193506e536acbc23c29ec539fdf1cb26e2071c70fbf1fe616a9ebf4116a",
+        "a86f23e7291f0088c03a318d9d1ab4f6ea0ffc0ec3d4e39d5cf41a8711225d5d",
+        "c49bb80e6167df43b1a2de26ca72bc1644217ff3e4d506770877dc5d2d7f1120",
+        "cbcc4595853b7f0baed001706e42090d12f0e98a8ff9e075df1dd502c44a7407",
+        "3b8e68d44a845dbff91dbbf6eb57df4655ed3b1bb3f3085c6782f84e01020a66"
+    ],
+    "merkle_root": "7db62a0239a097960c8c84429d14f8969b52ef58fb67869fecee49d556402777",
+    "commitment": "ac023348cff3a880b1e55dd7ec97211dce5fdbe968a7a48f27248b8d752a9c54",
+    "algorithm": "SHA256 domain-separated count-bound",
+    "serialized_bytes": 1483
+}

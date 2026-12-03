@@ -1,0 +1,62 @@
+[
+    {
+        "incident_id": "E11B-6a828d94637a-0000",
+        "timestamp": "2026-12-03T14:42:55.321295+00:00",
+        "machine_id": "TEST-M01",
+        "production_line": "TEST-L01",
+        "temperature": 75.0,
+        "vibration": 1.1,
+        "acoustic": 0.8,
+        "current": 14.0,
+        "status": "TEST_INCIDENT",
+        "source": "controlled_synthetic"
+    },
+    {
+        "incident_id": "E11B-6a828d94637a-0001",
+        "timestamp": "2026-12-03T14:42:55.321295+00:00",
+        "machine_id": "TEST-M01",
+        "production_line": "TEST-L01",
+        "temperature": 76.0,
+        "vibration": 1.11,
+        "acoustic": 0.81,
+        "current": 14.1,
+        "status": "TEST_INCIDENT",
+        "source": "controlled_synthetic"
+    },
+    {
+        "incident_id": "E11B-6a828d94637a-0002",
+        "timestamp": "2026-12-03T14:42:55.321295+00:00",
+        "machine_id": "TEST-M01",
+        "production_line": "TEST-L01",
+        "temperature": 77.0,
+        "vibration": 1.12,
+        "acoustic": 0.8200000000000001,
+        "current": 14.2,
+        "status": "TEST_INCIDENT",
+        "source": "controlled_synthetic"
+    },
+    {
+        "incident_id": "E11B-6a828d94637a-0003",
+        "timestamp": "2026-12-03T14:42:55.321295+00:00",
+        "machine_id": "TEST-M01",
+        "production_line": "TEST-L01",
+        "temperature": 78.0,
+        "vibration": 1.1300000000000001,
+        "acoustic": 0.8300000000000001,
+        "current": 14.3,
+        "status": "TEST_INCIDENT",
+        "source": "controlled_synthetic"
+    },
+    {
+        "incident_id": "E11B-6a828d94637a-0004",
+        "timestamp": "2026-12-03T14:42:55.321295+00:00",
+        "machine_id": "TEST-M01",
+        "production_line": "TEST-L01",
+        "temperature": 79.0,
+        "vibration": 1.1400000000000001,
+        "acoustic": 0.8400000000000001,
+        "current": 14.4,
+        "status": "TEST_INCIDENT",
+        "source": "controlled_synthetic"
+    }
+]
