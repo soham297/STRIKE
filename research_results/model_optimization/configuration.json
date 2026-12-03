@@ -1,0 +1,74 @@
+{
+  "dataset_sha256": "dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e",
+  "seed": 42,
+  "python": "3.12.4",
+  "sklearn": "1.9.0",
+  "numpy": "2.5.1",
+  "pandas": "3.0.5",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "protocol": "5 outer development folds, 3 inner folds, AP grid selection, inner OOF F1/F2 thresholds, E04 holdout reused for exploratory follow-up; no independent confirmation",
+  "thread_limit": 1,
+  "models": [
+    "LR",
+    "RF",
+    "HGB",
+    "XGB"
+  ],
+  "grids": {
+    "LR": {
+      "C": [
+        0.1,
+        1,
+        10
+      ],
+      "class_weight": [
+        null,
+        "balanced"
+      ]
+    },
+    "RF": {
+      "max_depth": [
+        6,
+        null
+      ],
+      "min_samples_leaf": [
+        1,
+        4
+      ],
+      "class_weight": [
+        null,
+        "balanced"
+      ]
+    },
+    "HGB": {
+      "max_leaf_nodes": [
+        15,
+        31
+      ],
+      "learning_rate": [
+        0.05,
+        0.1
+      ],
+      "class_weight": [
+        null,
+        "balanced"
+      ]
+    },
+    "XGB": {
+      "max_depth": [
+        3,
+        6
+      ],
+      "learning_rate": [
+        0.05,
+        0.1
+      ],
+      "scale_pos_weight": [
+        1,
+        10,
+        28
+      ]
+    }
+  },
+  "holdout_n": 2000
+}
