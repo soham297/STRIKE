@@ -1,0 +1,32 @@
+{
+  "device": "Raspberry Pi 3 Model B Rev 1.2",
+  "platform": "Linux-6.12.75+rpt-rpi-v7-armv7l-with-glibc2.41",
+  "processor": "",
+  "python": "3.13.5",
+  "openssl": "OpenSSL 3.5.5 27 Jan 2026",
+  "cpu_logical": 4,
+  "canonical_records_sha256": "a220a2548e8c5da028ef9718df359c147fabc6313253b99b8edfb5587603d726",
+  "source_records": 54,
+  "sizes": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024,
+    2048,
+    4096
+  ],
+  "rounds": 30,
+  "temperature_before_c": 48.312,
+  "temperature_after_c": 51.54,
+  "workload": "deterministic repeated incident templates with unique synthetic IDs; original 54 records for legacy roots",
+  "measurement": "single operation timings including Python calls; allocation peak measured separately using tracemalloc, not RSS; proof payload excludes index/count/framing; no I/O or blockchain",
+  "legacy": "SHA256 UTF-8 sorted JSON, ASCII hex parent concatenation, duplicate odd last",
+  "alternative": "SHA256(00||payload), SHA256(01||left||right), SHA256(02||uint64be(count)||root); duplicate odd last; experimental not claimed novel"
+}
