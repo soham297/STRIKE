@@ -1,0 +1,21 @@
+{
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "python": "3.12.4",
+  "openssl": "OpenSSL 3.0.14 4 Jun 2024",
+  "cpu_logical": 16,
+  "device": "AMD64",
+  "source_file_sha256": "53698b1518b94646d8f98a9164311c2c4420289a66ada6bd7b1d49a19e477037",
+  "canonical_records_sha256": "a220a2548e8c5da028ef9718df359c147fabc6313253b99b8edfb5587603d726",
+  "incident_count": 54,
+  "incident_bytes_min": 261,
+  "incident_bytes_max": 265,
+  "incident_bytes_mean": 263.7962962962963,
+  "rounds": 100,
+  "operations_per_round": 200,
+  "temperature_before_c": null,
+  "temperature_after_c": null,
+  "measurement": "block amortized latency includes Python loop and function call; percentiles across block means, not individual operation tail latency; CPU includes case preparation; no network or storage I/O in timed loop",
+  "serialization": "json.dumps(sort_keys=True, allow_nan=False), UTF-8, default separators and ASCII escaping",
+  "security_scope": "trusted reference digest, not authentication, deletion/reordering of incident sequence, or blockchain verification"
+}

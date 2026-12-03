@@ -1,0 +1,13 @@
+algorithm,test,expected,correct,total
+SHA-256,unchanged,accept,54,54
+SHA-256,reordered_keys,accept,54,54
+SHA-256,modified_status,reject,54,54
+SHA-256,removed_field,reject,54,54
+SHA3-256,unchanged,accept,54,54
+SHA3-256,reordered_keys,accept,54,54
+SHA3-256,modified_status,reject,54,54
+SHA3-256,removed_field,reject,54,54
+BLAKE2s-256,unchanged,accept,54,54
+BLAKE2s-256,reordered_keys,accept,54,54
+BLAKE2s-256,modified_status,reject,54,54
+BLAKE2s-256,removed_field,reject,54,54
