@@ -1,0 +1,38 @@
+[
+    {
+        "batch_id": "BATCH001",
+        "machine_id": "M01",
+        "production_line": "LINE-A",
+        "timestamp": "2026-07-29 10:06:50",
+        "total_incidents": 20,
+        "critical_incidents": 20,
+        "risk_level": "HIGH",
+        "average_confidence": 91.8,
+        "model_version": "RF_v1.0",
+        "merkle_root": "f77c39d1ba3c30567ac1e592bf8c6269280c839ec504b40455c269532fb1cae1"
+    },
+    {
+        "batch_id": "BATCH002",
+        "machine_id": "M02",
+        "production_line": "LINE-A",
+        "timestamp": "2026-07-29 11:07:30",
+        "total_incidents": 20,
+        "critical_incidents": 20,
+        "risk_level": "HIGH",
+        "average_confidence": 93.85,
+        "model_version": "RF_v1.0",
+        "merkle_root": "a9c6a5385b82c2d37c4965635a5739c2030be6ef74e38ed36f01efb4faf575fd"
+    },
+    {
+        "batch_id": "BATCH003",
+        "machine_id": "M03",
+        "production_line": "LINE-A",
+        "timestamp": "2026-07-29 11:09:50",
+        "total_incidents": 14,
+        "critical_incidents": 14,
+        "risk_level": "HIGH",
+        "average_confidence": 94.43,
+        "model_version": "RF_v1.0",
+        "merkle_root": "37d0233c30511d082592017b40f26e59f56b8b86031cf55edc0bd2fe4cc4d94e"
+    }
+]
