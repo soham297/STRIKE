@@ -1,0 +1,10 @@
+{
+  "complete": true,
+  "measured": 50,
+  "warmup": 5,
+  "total_transactions": 55,
+  "total_gas": 4049714,
+  "pilot_p95_reserve_s": 0.522773294450235,
+  "all_readbacks_ok": true,
+  "note": "Provisional pooled reserve only; small pilot, no guarantee; independent evaluation required"
+}

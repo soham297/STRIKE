@@ -1,0 +1,21 @@
+{
+  "run_id": "e13-calibration-01",
+  "platform": "Linux-6.12.75+rpt-rpi-v7-armv7l-with-glibc2.41",
+  "python": "3.13.5",
+  "rpc_url": "http://10.126.24.131:8545",
+  "chain_id": 1337,
+  "genesis_hash": "412aff869eeb5a59bb6cd21ef7d7c5239cef942b33e0f5bb4a82f9fdd59c9ed8",
+  "contract": "0xd0B89f093Bef68017ECF3f111f5F8F90288D891e",
+  "seed": 42,
+  "sizes": [
+    1,
+    5,
+    10,
+    20,
+    54
+  ],
+  "repetitions": 10,
+  "warmup": 5,
+  "measurement": "service includes commitment, evidence writes, submit, receipt, readback and event validation; excludes input generation and deployment; sequential no queue; synthetic workload; receipt not finality",
+  "utc": "2026-12-03T16:07:10.345935+00:00"
+}

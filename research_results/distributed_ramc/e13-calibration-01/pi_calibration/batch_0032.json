@@ -1,0 +1,22 @@
+{
+  "index": 32,
+  "records": [
+    {
+      "incident_id": "E13A-0032-0000",
+      "source": "controlled_synthetic",
+      "priority": "calibration",
+      "features": {
+        "temperature": 75.0,
+        "vibration": 1.1,
+        "current": 14.0
+      },
+      "padding": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+    }
+  ],
+  "commitment": "9de3c4af9a226e099864a7fb02139416915b1a47e5f9e6f73115af9becf56de7",
+  "warmup": false,
+  "status": "verified",
+  "tx_hash": "5f36b696e1cc76d1f12df759cb1e1588ffb1f4685f096f5abc18e351d10db79f",
+  "block": 1240,
+  "gas": 73322
+}
