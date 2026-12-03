@@ -1,0 +1,31 @@
+{
+  "device": "AMD64",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "python": "3.12.4",
+  "cpu_logical": 16,
+  "ram_bytes": 16849297408,
+  "versions": {
+    "scikit-learn": "1.9.0",
+    "numpy": "2.5.1",
+    "pandas": "3.0.5",
+    "joblib": "1.5.3",
+    "psutil": "7.2.2",
+    "xgboost": "3.4.1",
+    "threadpoolctl": "3.6.0"
+  },
+  "source_sklearn": "1.9.0",
+  "dataset_sha256": "dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e",
+  "source_parameters_sha256": "dbd39469c6ed842fb0e0e91ad194c2ca1f4a9a67d4c4d7a849e98dedaaf3e10a",
+  "mode": "refit",
+  "thread_limit": 1,
+  "models": [
+    "LR",
+    "RF",
+    "HGB",
+    "XGB"
+  ],
+  "single_repeats": 300,
+  "batch_repeats": 30,
+  "measurement": "prebuilt DataFrame -> preprocessing -> predict_proba -> F1 threshold; excludes acquisition, hashing and blockchain; RSS sampled every 20 ms; CPU percent relative to one core"
+}
