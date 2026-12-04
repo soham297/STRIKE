@@ -1,0 +1,987 @@
+{
+  "profile": "full",
+  "cases": [
+    {
+      "case_id": "case_000",
+      "policy": "ramc",
+      "rate": 1,
+      "pattern": "poisson",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "515f17f6609da3fb902ce13d75b42543018616c9f5e448270d6cee2316cc123b"
+    },
+    {
+      "case_id": "case_001",
+      "policy": "deadline_only",
+      "rate": 1,
+      "pattern": "poisson",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "515f17f6609da3fb902ce13d75b42543018616c9f5e448270d6cee2316cc123b"
+    },
+    {
+      "case_id": "case_002",
+      "policy": "periodic",
+      "rate": 1,
+      "pattern": "poisson",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "515f17f6609da3fb902ce13d75b42543018616c9f5e448270d6cee2316cc123b"
+    },
+    {
+      "case_id": "case_003",
+      "policy": "individual",
+      "rate": 1,
+      "pattern": "poisson",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "515f17f6609da3fb902ce13d75b42543018616c9f5e448270d6cee2316cc123b"
+    },
+    {
+      "case_id": "case_004",
+      "policy": "fixed",
+      "rate": 1,
+      "pattern": "poisson",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "515f17f6609da3fb902ce13d75b42543018616c9f5e448270d6cee2316cc123b"
+    },
+    {
+      "case_id": "case_005",
+      "policy": "hybrid",
+      "rate": 1,
+      "pattern": "poisson",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "515f17f6609da3fb902ce13d75b42543018616c9f5e448270d6cee2316cc123b"
+    },
+    {
+      "case_id": "case_006",
+      "policy": "individual",
+      "rate": 1,
+      "pattern": "poisson",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "70b53f004ebaa2f5108b812f2e7bbd0c805bfb4bdb5f3a03a655d80cb7676cdb"
+    },
+    {
+      "case_id": "case_007",
+      "policy": "deadline_only",
+      "rate": 1,
+      "pattern": "poisson",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "70b53f004ebaa2f5108b812f2e7bbd0c805bfb4bdb5f3a03a655d80cb7676cdb"
+    },
+    {
+      "case_id": "case_008",
+      "policy": "hybrid",
+      "rate": 1,
+      "pattern": "poisson",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "70b53f004ebaa2f5108b812f2e7bbd0c805bfb4bdb5f3a03a655d80cb7676cdb"
+    },
+    {
+      "case_id": "case_009",
+      "policy": "periodic",
+      "rate": 1,
+      "pattern": "poisson",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "70b53f004ebaa2f5108b812f2e7bbd0c805bfb4bdb5f3a03a655d80cb7676cdb"
+    },
+    {
+      "case_id": "case_010",
+      "policy": "ramc",
+      "rate": 1,
+      "pattern": "poisson",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "70b53f004ebaa2f5108b812f2e7bbd0c805bfb4bdb5f3a03a655d80cb7676cdb"
+    },
+    {
+      "case_id": "case_011",
+      "policy": "fixed",
+      "rate": 1,
+      "pattern": "poisson",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "70b53f004ebaa2f5108b812f2e7bbd0c805bfb4bdb5f3a03a655d80cb7676cdb"
+    },
+    {
+      "case_id": "case_012",
+      "policy": "deadline_only",
+      "rate": 1,
+      "pattern": "poisson",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "6bcf825364806b3f90d7bbe7b26c902d85ea3ca47c9feebf2785c2e4613e7615"
+    },
+    {
+      "case_id": "case_013",
+      "policy": "individual",
+      "rate": 1,
+      "pattern": "poisson",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "6bcf825364806b3f90d7bbe7b26c902d85ea3ca47c9feebf2785c2e4613e7615"
+    },
+    {
+      "case_id": "case_014",
+      "policy": "hybrid",
+      "rate": 1,
+      "pattern": "poisson",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "6bcf825364806b3f90d7bbe7b26c902d85ea3ca47c9feebf2785c2e4613e7615"
+    },
+    {
+      "case_id": "case_015",
+      "policy": "fixed",
+      "rate": 1,
+      "pattern": "poisson",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "6bcf825364806b3f90d7bbe7b26c902d85ea3ca47c9feebf2785c2e4613e7615"
+    },
+    {
+      "case_id": "case_016",
+      "policy": "periodic",
+      "rate": 1,
+      "pattern": "poisson",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "6bcf825364806b3f90d7bbe7b26c902d85ea3ca47c9feebf2785c2e4613e7615"
+    },
+    {
+      "case_id": "case_017",
+      "policy": "ramc",
+      "rate": 1,
+      "pattern": "poisson",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "6bcf825364806b3f90d7bbe7b26c902d85ea3ca47c9feebf2785c2e4613e7615"
+    },
+    {
+      "case_id": "case_018",
+      "policy": "hybrid",
+      "rate": 5,
+      "pattern": "poisson",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "9d337cef9957a3877fc912e08be0af51eaf3ed899658f6df5e83b3274f441ba2"
+    },
+    {
+      "case_id": "case_019",
+      "policy": "periodic",
+      "rate": 5,
+      "pattern": "poisson",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "9d337cef9957a3877fc912e08be0af51eaf3ed899658f6df5e83b3274f441ba2"
+    },
+    {
+      "case_id": "case_020",
+      "policy": "ramc",
+      "rate": 5,
+      "pattern": "poisson",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "9d337cef9957a3877fc912e08be0af51eaf3ed899658f6df5e83b3274f441ba2"
+    },
+    {
+      "case_id": "case_021",
+      "policy": "fixed",
+      "rate": 5,
+      "pattern": "poisson",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "9d337cef9957a3877fc912e08be0af51eaf3ed899658f6df5e83b3274f441ba2"
+    },
+    {
+      "case_id": "case_022",
+      "policy": "deadline_only",
+      "rate": 5,
+      "pattern": "poisson",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "9d337cef9957a3877fc912e08be0af51eaf3ed899658f6df5e83b3274f441ba2"
+    },
+    {
+      "case_id": "case_023",
+      "policy": "individual",
+      "rate": 5,
+      "pattern": "poisson",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "9d337cef9957a3877fc912e08be0af51eaf3ed899658f6df5e83b3274f441ba2"
+    },
+    {
+      "case_id": "case_024",
+      "policy": "deadline_only",
+      "rate": 5,
+      "pattern": "poisson",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "28be90570cb4cdc4b69a3b8358683901142bba8974ad77582ace318c8016495b"
+    },
+    {
+      "case_id": "case_025",
+      "policy": "hybrid",
+      "rate": 5,
+      "pattern": "poisson",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "28be90570cb4cdc4b69a3b8358683901142bba8974ad77582ace318c8016495b"
+    },
+    {
+      "case_id": "case_026",
+      "policy": "periodic",
+      "rate": 5,
+      "pattern": "poisson",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "28be90570cb4cdc4b69a3b8358683901142bba8974ad77582ace318c8016495b"
+    },
+    {
+      "case_id": "case_027",
+      "policy": "fixed",
+      "rate": 5,
+      "pattern": "poisson",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "28be90570cb4cdc4b69a3b8358683901142bba8974ad77582ace318c8016495b"
+    },
+    {
+      "case_id": "case_028",
+      "policy": "individual",
+      "rate": 5,
+      "pattern": "poisson",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "28be90570cb4cdc4b69a3b8358683901142bba8974ad77582ace318c8016495b"
+    },
+    {
+      "case_id": "case_029",
+      "policy": "ramc",
+      "rate": 5,
+      "pattern": "poisson",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "28be90570cb4cdc4b69a3b8358683901142bba8974ad77582ace318c8016495b"
+    },
+    {
+      "case_id": "case_030",
+      "policy": "individual",
+      "rate": 5,
+      "pattern": "poisson",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "1f12ca1af283ffd5cd3d4925881423a531697132e4708f7884fb3cb831973f31"
+    },
+    {
+      "case_id": "case_031",
+      "policy": "fixed",
+      "rate": 5,
+      "pattern": "poisson",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "1f12ca1af283ffd5cd3d4925881423a531697132e4708f7884fb3cb831973f31"
+    },
+    {
+      "case_id": "case_032",
+      "policy": "hybrid",
+      "rate": 5,
+      "pattern": "poisson",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "1f12ca1af283ffd5cd3d4925881423a531697132e4708f7884fb3cb831973f31"
+    },
+    {
+      "case_id": "case_033",
+      "policy": "periodic",
+      "rate": 5,
+      "pattern": "poisson",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "1f12ca1af283ffd5cd3d4925881423a531697132e4708f7884fb3cb831973f31"
+    },
+    {
+      "case_id": "case_034",
+      "policy": "ramc",
+      "rate": 5,
+      "pattern": "poisson",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "1f12ca1af283ffd5cd3d4925881423a531697132e4708f7884fb3cb831973f31"
+    },
+    {
+      "case_id": "case_035",
+      "policy": "deadline_only",
+      "rate": 5,
+      "pattern": "poisson",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "1f12ca1af283ffd5cd3d4925881423a531697132e4708f7884fb3cb831973f31"
+    },
+    {
+      "case_id": "case_036",
+      "policy": "deadline_only",
+      "rate": 20,
+      "pattern": "poisson",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "49bb2c907b284971a549618cbd38881513ecd93ff5879a7d4755a29f4f7cf36b"
+    },
+    {
+      "case_id": "case_037",
+      "policy": "hybrid",
+      "rate": 20,
+      "pattern": "poisson",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "49bb2c907b284971a549618cbd38881513ecd93ff5879a7d4755a29f4f7cf36b"
+    },
+    {
+      "case_id": "case_038",
+      "policy": "individual",
+      "rate": 20,
+      "pattern": "poisson",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "49bb2c907b284971a549618cbd38881513ecd93ff5879a7d4755a29f4f7cf36b"
+    },
+    {
+      "case_id": "case_039",
+      "policy": "fixed",
+      "rate": 20,
+      "pattern": "poisson",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "49bb2c907b284971a549618cbd38881513ecd93ff5879a7d4755a29f4f7cf36b"
+    },
+    {
+      "case_id": "case_040",
+      "policy": "ramc",
+      "rate": 20,
+      "pattern": "poisson",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "49bb2c907b284971a549618cbd38881513ecd93ff5879a7d4755a29f4f7cf36b"
+    },
+    {
+      "case_id": "case_041",
+      "policy": "periodic",
+      "rate": 20,
+      "pattern": "poisson",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "49bb2c907b284971a549618cbd38881513ecd93ff5879a7d4755a29f4f7cf36b"
+    },
+    {
+      "case_id": "case_042",
+      "policy": "ramc",
+      "rate": 20,
+      "pattern": "poisson",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "005e1980677e0229cc0c746946a6c91fc4d39d44c4003ceb3ed220959100562b"
+    },
+    {
+      "case_id": "case_043",
+      "policy": "periodic",
+      "rate": 20,
+      "pattern": "poisson",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "005e1980677e0229cc0c746946a6c91fc4d39d44c4003ceb3ed220959100562b"
+    },
+    {
+      "case_id": "case_044",
+      "policy": "individual",
+      "rate": 20,
+      "pattern": "poisson",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "005e1980677e0229cc0c746946a6c91fc4d39d44c4003ceb3ed220959100562b"
+    },
+    {
+      "case_id": "case_045",
+      "policy": "deadline_only",
+      "rate": 20,
+      "pattern": "poisson",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "005e1980677e0229cc0c746946a6c91fc4d39d44c4003ceb3ed220959100562b"
+    },
+    {
+      "case_id": "case_046",
+      "policy": "fixed",
+      "rate": 20,
+      "pattern": "poisson",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "005e1980677e0229cc0c746946a6c91fc4d39d44c4003ceb3ed220959100562b"
+    },
+    {
+      "case_id": "case_047",
+      "policy": "hybrid",
+      "rate": 20,
+      "pattern": "poisson",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "005e1980677e0229cc0c746946a6c91fc4d39d44c4003ceb3ed220959100562b"
+    },
+    {
+      "case_id": "case_048",
+      "policy": "hybrid",
+      "rate": 20,
+      "pattern": "poisson",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "4afc84350adb5d55937134631856f2605d99f35b6ab7654ce7f7cd529a5583c8"
+    },
+    {
+      "case_id": "case_049",
+      "policy": "ramc",
+      "rate": 20,
+      "pattern": "poisson",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "4afc84350adb5d55937134631856f2605d99f35b6ab7654ce7f7cd529a5583c8"
+    },
+    {
+      "case_id": "case_050",
+      "policy": "individual",
+      "rate": 20,
+      "pattern": "poisson",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "4afc84350adb5d55937134631856f2605d99f35b6ab7654ce7f7cd529a5583c8"
+    },
+    {
+      "case_id": "case_051",
+      "policy": "periodic",
+      "rate": 20,
+      "pattern": "poisson",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "4afc84350adb5d55937134631856f2605d99f35b6ab7654ce7f7cd529a5583c8"
+    },
+    {
+      "case_id": "case_052",
+      "policy": "fixed",
+      "rate": 20,
+      "pattern": "poisson",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "4afc84350adb5d55937134631856f2605d99f35b6ab7654ce7f7cd529a5583c8"
+    },
+    {
+      "case_id": "case_053",
+      "policy": "deadline_only",
+      "rate": 20,
+      "pattern": "poisson",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "4afc84350adb5d55937134631856f2605d99f35b6ab7654ce7f7cd529a5583c8"
+    },
+    {
+      "case_id": "case_054",
+      "policy": "hybrid",
+      "rate": 1,
+      "pattern": "bursty",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "ebf689109122745582ea6d4c0d665f4352ff257150632d45be87380384cdb1f9"
+    },
+    {
+      "case_id": "case_055",
+      "policy": "individual",
+      "rate": 1,
+      "pattern": "bursty",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "ebf689109122745582ea6d4c0d665f4352ff257150632d45be87380384cdb1f9"
+    },
+    {
+      "case_id": "case_056",
+      "policy": "periodic",
+      "rate": 1,
+      "pattern": "bursty",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "ebf689109122745582ea6d4c0d665f4352ff257150632d45be87380384cdb1f9"
+    },
+    {
+      "case_id": "case_057",
+      "policy": "deadline_only",
+      "rate": 1,
+      "pattern": "bursty",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "ebf689109122745582ea6d4c0d665f4352ff257150632d45be87380384cdb1f9"
+    },
+    {
+      "case_id": "case_058",
+      "policy": "fixed",
+      "rate": 1,
+      "pattern": "bursty",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "ebf689109122745582ea6d4c0d665f4352ff257150632d45be87380384cdb1f9"
+    },
+    {
+      "case_id": "case_059",
+      "policy": "ramc",
+      "rate": 1,
+      "pattern": "bursty",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "ebf689109122745582ea6d4c0d665f4352ff257150632d45be87380384cdb1f9"
+    },
+    {
+      "case_id": "case_060",
+      "policy": "periodic",
+      "rate": 1,
+      "pattern": "bursty",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "9483b0ba5039b42c52e7c3dbafceb79a638211ad59b39d61f85c676de19201bd"
+    },
+    {
+      "case_id": "case_061",
+      "policy": "individual",
+      "rate": 1,
+      "pattern": "bursty",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "9483b0ba5039b42c52e7c3dbafceb79a638211ad59b39d61f85c676de19201bd"
+    },
+    {
+      "case_id": "case_062",
+      "policy": "fixed",
+      "rate": 1,
+      "pattern": "bursty",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "9483b0ba5039b42c52e7c3dbafceb79a638211ad59b39d61f85c676de19201bd"
+    },
+    {
+      "case_id": "case_063",
+      "policy": "hybrid",
+      "rate": 1,
+      "pattern": "bursty",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "9483b0ba5039b42c52e7c3dbafceb79a638211ad59b39d61f85c676de19201bd"
+    },
+    {
+      "case_id": "case_064",
+      "policy": "ramc",
+      "rate": 1,
+      "pattern": "bursty",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "9483b0ba5039b42c52e7c3dbafceb79a638211ad59b39d61f85c676de19201bd"
+    },
+    {
+      "case_id": "case_065",
+      "policy": "deadline_only",
+      "rate": 1,
+      "pattern": "bursty",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "9483b0ba5039b42c52e7c3dbafceb79a638211ad59b39d61f85c676de19201bd"
+    },
+    {
+      "case_id": "case_066",
+      "policy": "fixed",
+      "rate": 1,
+      "pattern": "bursty",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "f2aa96d26d1d58b0ca00f686ca870799ffe967fe61516dccd995d26989ef4907"
+    },
+    {
+      "case_id": "case_067",
+      "policy": "deadline_only",
+      "rate": 1,
+      "pattern": "bursty",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "f2aa96d26d1d58b0ca00f686ca870799ffe967fe61516dccd995d26989ef4907"
+    },
+    {
+      "case_id": "case_068",
+      "policy": "hybrid",
+      "rate": 1,
+      "pattern": "bursty",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "f2aa96d26d1d58b0ca00f686ca870799ffe967fe61516dccd995d26989ef4907"
+    },
+    {
+      "case_id": "case_069",
+      "policy": "ramc",
+      "rate": 1,
+      "pattern": "bursty",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "f2aa96d26d1d58b0ca00f686ca870799ffe967fe61516dccd995d26989ef4907"
+    },
+    {
+      "case_id": "case_070",
+      "policy": "periodic",
+      "rate": 1,
+      "pattern": "bursty",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "f2aa96d26d1d58b0ca00f686ca870799ffe967fe61516dccd995d26989ef4907"
+    },
+    {
+      "case_id": "case_071",
+      "policy": "individual",
+      "rate": 1,
+      "pattern": "bursty",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "f2aa96d26d1d58b0ca00f686ca870799ffe967fe61516dccd995d26989ef4907"
+    },
+    {
+      "case_id": "case_072",
+      "policy": "individual",
+      "rate": 5,
+      "pattern": "bursty",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "192d7f8e3d4fea72c1323d17541652bee62b267cf22acef09d14d269abe33ae3"
+    },
+    {
+      "case_id": "case_073",
+      "policy": "ramc",
+      "rate": 5,
+      "pattern": "bursty",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "192d7f8e3d4fea72c1323d17541652bee62b267cf22acef09d14d269abe33ae3"
+    },
+    {
+      "case_id": "case_074",
+      "policy": "deadline_only",
+      "rate": 5,
+      "pattern": "bursty",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "192d7f8e3d4fea72c1323d17541652bee62b267cf22acef09d14d269abe33ae3"
+    },
+    {
+      "case_id": "case_075",
+      "policy": "hybrid",
+      "rate": 5,
+      "pattern": "bursty",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "192d7f8e3d4fea72c1323d17541652bee62b267cf22acef09d14d269abe33ae3"
+    },
+    {
+      "case_id": "case_076",
+      "policy": "periodic",
+      "rate": 5,
+      "pattern": "bursty",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "192d7f8e3d4fea72c1323d17541652bee62b267cf22acef09d14d269abe33ae3"
+    },
+    {
+      "case_id": "case_077",
+      "policy": "fixed",
+      "rate": 5,
+      "pattern": "bursty",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "192d7f8e3d4fea72c1323d17541652bee62b267cf22acef09d14d269abe33ae3"
+    },
+    {
+      "case_id": "case_078",
+      "policy": "deadline_only",
+      "rate": 5,
+      "pattern": "bursty",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "810fd158720d3cf02cd39187f48b46e6a3bdd5a14b5231afd9eba73fccfb4c93"
+    },
+    {
+      "case_id": "case_079",
+      "policy": "hybrid",
+      "rate": 5,
+      "pattern": "bursty",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "810fd158720d3cf02cd39187f48b46e6a3bdd5a14b5231afd9eba73fccfb4c93"
+    },
+    {
+      "case_id": "case_080",
+      "policy": "individual",
+      "rate": 5,
+      "pattern": "bursty",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "810fd158720d3cf02cd39187f48b46e6a3bdd5a14b5231afd9eba73fccfb4c93"
+    },
+    {
+      "case_id": "case_081",
+      "policy": "ramc",
+      "rate": 5,
+      "pattern": "bursty",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "810fd158720d3cf02cd39187f48b46e6a3bdd5a14b5231afd9eba73fccfb4c93"
+    },
+    {
+      "case_id": "case_082",
+      "policy": "fixed",
+      "rate": 5,
+      "pattern": "bursty",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "810fd158720d3cf02cd39187f48b46e6a3bdd5a14b5231afd9eba73fccfb4c93"
+    },
+    {
+      "case_id": "case_083",
+      "policy": "periodic",
+      "rate": 5,
+      "pattern": "bursty",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "810fd158720d3cf02cd39187f48b46e6a3bdd5a14b5231afd9eba73fccfb4c93"
+    },
+    {
+      "case_id": "case_084",
+      "policy": "periodic",
+      "rate": 5,
+      "pattern": "bursty",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "e58e46c8bfb877a9dd8a4755582fdb4f6d8ab004beaa1d00cd372443db3243af"
+    },
+    {
+      "case_id": "case_085",
+      "policy": "ramc",
+      "rate": 5,
+      "pattern": "bursty",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "e58e46c8bfb877a9dd8a4755582fdb4f6d8ab004beaa1d00cd372443db3243af"
+    },
+    {
+      "case_id": "case_086",
+      "policy": "fixed",
+      "rate": 5,
+      "pattern": "bursty",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "e58e46c8bfb877a9dd8a4755582fdb4f6d8ab004beaa1d00cd372443db3243af"
+    },
+    {
+      "case_id": "case_087",
+      "policy": "hybrid",
+      "rate": 5,
+      "pattern": "bursty",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "e58e46c8bfb877a9dd8a4755582fdb4f6d8ab004beaa1d00cd372443db3243af"
+    },
+    {
+      "case_id": "case_088",
+      "policy": "individual",
+      "rate": 5,
+      "pattern": "bursty",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "e58e46c8bfb877a9dd8a4755582fdb4f6d8ab004beaa1d00cd372443db3243af"
+    },
+    {
+      "case_id": "case_089",
+      "policy": "deadline_only",
+      "rate": 5,
+      "pattern": "bursty",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "e58e46c8bfb877a9dd8a4755582fdb4f6d8ab004beaa1d00cd372443db3243af"
+    },
+    {
+      "case_id": "case_090",
+      "policy": "periodic",
+      "rate": 20,
+      "pattern": "bursty",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "a689f8aa4e051941fea65ec76b99a636f3752c31818b4dc3b46caeeea8f6a2e9"
+    },
+    {
+      "case_id": "case_091",
+      "policy": "ramc",
+      "rate": 20,
+      "pattern": "bursty",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "a689f8aa4e051941fea65ec76b99a636f3752c31818b4dc3b46caeeea8f6a2e9"
+    },
+    {
+      "case_id": "case_092",
+      "policy": "hybrid",
+      "rate": 20,
+      "pattern": "bursty",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "a689f8aa4e051941fea65ec76b99a636f3752c31818b4dc3b46caeeea8f6a2e9"
+    },
+    {
+      "case_id": "case_093",
+      "policy": "deadline_only",
+      "rate": 20,
+      "pattern": "bursty",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "a689f8aa4e051941fea65ec76b99a636f3752c31818b4dc3b46caeeea8f6a2e9"
+    },
+    {
+      "case_id": "case_094",
+      "policy": "fixed",
+      "rate": 20,
+      "pattern": "bursty",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "a689f8aa4e051941fea65ec76b99a636f3752c31818b4dc3b46caeeea8f6a2e9"
+    },
+    {
+      "case_id": "case_095",
+      "policy": "individual",
+      "rate": 20,
+      "pattern": "bursty",
+      "seed": 4400,
+      "records": 54,
+      "workload_sha256": "a689f8aa4e051941fea65ec76b99a636f3752c31818b4dc3b46caeeea8f6a2e9"
+    },
+    {
+      "case_id": "case_096",
+      "policy": "fixed",
+      "rate": 20,
+      "pattern": "bursty",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "548f76f30effed1ba5ecf1a8aa4c0bc5ce192a1278236909887aa24865777ee0"
+    },
+    {
+      "case_id": "case_097",
+      "policy": "individual",
+      "rate": 20,
+      "pattern": "bursty",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "548f76f30effed1ba5ecf1a8aa4c0bc5ce192a1278236909887aa24865777ee0"
+    },
+    {
+      "case_id": "case_098",
+      "policy": "ramc",
+      "rate": 20,
+      "pattern": "bursty",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "548f76f30effed1ba5ecf1a8aa4c0bc5ce192a1278236909887aa24865777ee0"
+    },
+    {
+      "case_id": "case_099",
+      "policy": "hybrid",
+      "rate": 20,
+      "pattern": "bursty",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "548f76f30effed1ba5ecf1a8aa4c0bc5ce192a1278236909887aa24865777ee0"
+    },
+    {
+      "case_id": "case_100",
+      "policy": "deadline_only",
+      "rate": 20,
+      "pattern": "bursty",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "548f76f30effed1ba5ecf1a8aa4c0bc5ce192a1278236909887aa24865777ee0"
+    },
+    {
+      "case_id": "case_101",
+      "policy": "periodic",
+      "rate": 20,
+      "pattern": "bursty",
+      "seed": 4401,
+      "records": 54,
+      "workload_sha256": "548f76f30effed1ba5ecf1a8aa4c0bc5ce192a1278236909887aa24865777ee0"
+    },
+    {
+      "case_id": "case_102",
+      "policy": "ramc",
+      "rate": 20,
+      "pattern": "bursty",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "876037868013190ce8c0cf9e02cf1e7f124f6f915004d4dc81808a41492d7978"
+    },
+    {
+      "case_id": "case_103",
+      "policy": "fixed",
+      "rate": 20,
+      "pattern": "bursty",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "876037868013190ce8c0cf9e02cf1e7f124f6f915004d4dc81808a41492d7978"
+    },
+    {
+      "case_id": "case_104",
+      "policy": "individual",
+      "rate": 20,
+      "pattern": "bursty",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "876037868013190ce8c0cf9e02cf1e7f124f6f915004d4dc81808a41492d7978"
+    },
+    {
+      "case_id": "case_105",
+      "policy": "hybrid",
+      "rate": 20,
+      "pattern": "bursty",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "876037868013190ce8c0cf9e02cf1e7f124f6f915004d4dc81808a41492d7978"
+    },
+    {
+      "case_id": "case_106",
+      "policy": "periodic",
+      "rate": 20,
+      "pattern": "bursty",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "876037868013190ce8c0cf9e02cf1e7f124f6f915004d4dc81808a41492d7978"
+    },
+    {
+      "case_id": "case_107",
+      "policy": "deadline_only",
+      "rate": 20,
+      "pattern": "bursty",
+      "seed": 4402,
+      "records": 54,
+      "workload_sha256": "876037868013190ce8c0cf9e02cf1e7f124f6f915004d4dc81808a41492d7978"
+    }
+  ],
+  "reserve_s": 0.522773294450235,
+  "calibration_sha256": "bf3b24405e629f32c35a183e828ab84ee861b3239542a152147a3a0d05b3bde4",
+  "capacity": 20,
+  "period_s": 1.0,
+  "priority_budgets_s": {
+    "high": 1.5,
+    "medium": 4,
+    "low": 10
+  },
+  "note": "Synthetic priority weights and budgets; fixed before evaluation. Periodic timer from first pending arrival; final partial flush for all policies. Bursty generator uses eight fast and two slow gaps, nominal rate parameter, not exact realized rate."
+}
