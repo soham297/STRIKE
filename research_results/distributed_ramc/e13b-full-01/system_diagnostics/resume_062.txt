@@ -1,0 +1,6 @@
+2026-12-04T15:22:55+05:30
+               total        used        free      shared  buff/cache   available
+Mem:           921Mi       223Mi       403Mi        13Mi       360Mi       697Mi
+Swap:          920Mi        80Mi       840Mi
+throttled=0x50005
+temp=49.4'C
