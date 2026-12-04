@@ -1,0 +1,52 @@
+{
+  "profile": "full",
+  "seeds": [
+    5500,
+    5501,
+    5502,
+    5503,
+    5504,
+    5505,
+    5506,
+    5507,
+    5508,
+    5509
+  ],
+  "records": 200,
+  "rates": [
+    1,
+    5,
+    20
+  ],
+  "patterns": [
+    "poisson",
+    "bursty"
+  ],
+  "stalls": [
+    0,
+    1,
+    5,
+    10,
+    25
+  ],
+  "policies": [
+    "individual",
+    "fixed",
+    "periodic",
+    "hybrid",
+    "deadline_only",
+    "ramc",
+    "cr_ramc"
+  ],
+  "capacity": 20,
+  "period_s": 1.0,
+  "calibration_median_s": 0.4815837290007039,
+  "calibration_p95_s": 0.522773294450235,
+  "alpha": 0.2,
+  "margin_s": 0.04118956544953112,
+  "service_model": "constant calibrated median plus one injected delay on first worker operation per case; job-relative not wall-clock matched; completion is full service, not receipt",
+  "gas_model": "estimated first 90422 subsequent 73322; excludes deployment",
+  "cr_policy": "FIFO unsent records; dispatch only when idle; max 20 per job; EWMA with calibrated floor; no dropping; finite workload buffer; no hard deadlines",
+  "bursty": "eight fast gaps and two slow gaps, nominal rate parameter not exact mean",
+  "source": "E13-A pooled measured service summary; 50 samples; no new blockchain transactions"
+}
