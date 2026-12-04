@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "cases": 40,
+  "batches": 242,
+  "incidents": 2160,
+  "gas_reference": 18427756,
+  "checks": 1600,
+  "contract_call_checks": 4,
+  "all_expected_outcomes": true,
+  "block_before": 3494,
+  "block_after": 3494,
+  "utc": "2026-12-04T13:27:38.205400+00:00",
+  "scope": "Read-only commitment and trusted regenerated workload comparison; contract eth_call simulations on case_000 only; duplicate owner commitment permitted is a limitation; no sensor authenticity, availability or production finality guarantee."
+}
