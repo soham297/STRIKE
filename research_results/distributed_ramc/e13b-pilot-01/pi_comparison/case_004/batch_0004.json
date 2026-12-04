@@ -1,0 +1,24 @@
+{
+  "index": 4,
+  "records": [
+    {
+      "incident_id": "I00004",
+      "scheduled_s": 7.13326260009126,
+      "priority": "medium",
+      "weight": 3,
+      "budget_s": 4.0,
+      "source": "controlled_synthetic",
+      "features": {
+        "temperature": 75.4,
+        "vibration": 1.1,
+        "current": 14.0
+      },
+      "padding": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+    }
+  ],
+  "commitment": "e4ac0152704437e361dd6c13a79eb93532efbaced4aa9732918a70c00939cc4d",
+  "status": "verified",
+  "tx_hash": "33fa37cc7358c090f5b36c5a42a169de10b6d3e7f9e275a34fff8e935fc162d5",
+  "block": 1328,
+  "gas": 73322
+}

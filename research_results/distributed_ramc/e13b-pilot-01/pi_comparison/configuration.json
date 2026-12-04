@@ -1,0 +1,8 @@
+{
+  "platform": "Linux-6.12.75+rpt-rpi-v7-armv7l-with-glibc2.41",
+  "python": "3.13.5",
+  "rpc_url": "http://10.126.24.131:8545",
+  "plan_sha256": "a0f56f8bb447a49b03cb5a7ee1a5159b185f5b0af287b5322f34adcb860f177a",
+  "utc": "2026-12-04T05:27:18.568378+00:00",
+  "measurement": "Independent scheduled arrivals and FIFO worker; latency from observed arrival to receipt; scheduled-arrival latency also recorded; service includes commitment/evidence writes/receipt/readback/event validation; no ML; receipt not finality."
+}
