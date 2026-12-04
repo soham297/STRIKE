@@ -1,0 +1,8 @@
+{
+  "verified": true,
+  "cases": 108,
+  "incidents": 5832,
+  "gas": 127517864,
+  "utc": "2026-12-04T10:26:55.892772+00:00",
+  "scope": "Workload, commitments, receipts and gas; not independent verification of timing measurements"
+}
