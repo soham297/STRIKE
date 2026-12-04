@@ -1,0 +1,6 @@
+{
+  "complete": true,
+  "cases": 6000,
+  "incident_executions": 1200000,
+  "simulation": true
+}
