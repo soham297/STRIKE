@@ -157,5 +157,8 @@
     }
   ],
   "commitment": "3f052a607b88b9444b156479d123c1874b4489283686a59f897edb7b81b6e70e",
-  "status": "prepared"
+  "status": "verified",
+  "tx_hash": "b43eae490e1775f3099f98182d204b5976aa2453ee4794f38345c5d6ddf0e74c",
+  "block": 2196,
+  "gas": 90422
 }
