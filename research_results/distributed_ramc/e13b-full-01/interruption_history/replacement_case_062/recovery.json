@@ -1,0 +1,13 @@
+{
+  "status": "replacement_ready",
+  "utc": "2026-12-04T09:38:58.703445+00:00",
+  "case_id": "case_062",
+  "old_address": "0x8A896972CCC273B81e9bc2f74BBBDf23965B0aFE",
+  "old_commitments": 1,
+  "old_tx": "25579f0d324d7f1832ce2995a16b5c9db91b6bdf71dc06d23394ebf25974eb70",
+  "old_gas": 90422,
+  "note": "Failed attempt excluded from completed-case performance metrics; retained separately. Power/browser remediation before next segment. Original scheduling and timeout unchanged.",
+  "new_address": "0x60BB6d2Dfd4dE0eb9244Fa1B6A00d3074e6249f9",
+  "deployment_block": 2599,
+  "completed_before": 62
+}
